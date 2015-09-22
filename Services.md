@@ -4,7 +4,7 @@ The top services should be:
 
 1. /me (corresponds to Snap415UserProfile entity)
 
-2. /updates (corresponds to Snap415UserTaxEvents entity)
+2. /events (corresponds to Snap415UserTaxEvents entity)
 
 3. /deals (corresponds to Snap415UserDeals entity)
 
