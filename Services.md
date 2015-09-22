@@ -4,7 +4,7 @@ The top services should be:
 
 1. /me
 
-2./updates
+2. /updates
 
 3. /deals
 
