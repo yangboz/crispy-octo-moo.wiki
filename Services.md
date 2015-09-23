@@ -1,14 +1,27 @@
 The services exposed should be corresponding to the front end tabs and tab items.
 
-The top services should be:
+##The top services should be:
 
-1. /me (corresponds to Snap415UserProfile entity)
+Snap415Token object example:
 
-2. /events (corresponds to Snap415UserTaxEvents entity)
+<code>
+{"id": "10206030920185106","provider": "facebook","token":"CAAKyr6YzgJcBAHObATYTsLUJuhNUbHzJcYHyH0dk2BziHQIn6Jv66sOXi8FChLLUHvQhGx0Dh8qRoB6bYdm2LiK3PdZCPlZB05u4qPv9hUNJ6EMfgYDv22ksgwLlAe2ZCoCKLDtnZBF0HZA0gAwfl30Ulahpye9VUIKecSiOMz3EVgg3QsAZCFIFL5coKlEF9PrEJRcEJeH5OLPbBUeGB5"}
+</code>
 
-3. /deals (corresponds to Snap415UserDeals entity)
+###1. /me 
+(corresponds to Snap415UserProfile entity)
 
-4. /overview (corresponds to a summary of Snap415UserTaxEvents entity)
+###2. /events 
+(corresponds to Snap415UserTaxEvents entity)
 
+###3. /deals 
+(corresponds to Snap415UserDeals entity)
 
-The client should not request a service such as FB profile or FB posts. The server will use the token to retrieve the FB information, and then construct Snap415UserProfile, Snap415UserPosts, and after analysis, construct Snap415UserTaxEvents and Snap415UserDeals
+###4. /overview 
+(corresponds to a summary of Snap415UserTaxEvents entity)
+
+The client should not request a service such as FB profile or FB posts. 
+
+The server will use the token to retrieve the FB information, and then construct Snap415UserProfile, Snap415UserPosts.
+
+And after analysis, construct Snap415UserTaxEvents and Snap415UserDeals
