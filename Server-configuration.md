@@ -15,7 +15,9 @@ Maven3:
     sudo apt-get update
     sudo apt-get install maven3
 
-MongoDb: (https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
+MongoDb: 
+
+(https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
 
 Nginx:
 
@@ -26,4 +28,7 @@ Git:
 
     sudo apt-get install git
 
-Jenkins:
+Jenkins: 
+
+(https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu)
+
