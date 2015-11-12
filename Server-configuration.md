@@ -9,11 +9,20 @@ JDK8: (http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.ht
     sudo apt-get install oracle-java8-installer
 
 Maven3:
+   
+    #sudo apt-get remove maven2
+    sudo add-apt-repository "deb http://ppa.launchpad.net/natecarlson/maven3/ubuntu precise main"
+    sudo apt-get update
+    sudo apt-get install maven3
 
 MongoDb:
 
 Nginx:
 
+
+
 Git:
+
+    sudo apt-get install git
 
 Jenkins:
