@@ -15,11 +15,12 @@ Maven3:
     sudo apt-get update
     sudo apt-get install maven3
 
-MongoDb:
+MongoDb: (https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
 
 Nginx:
 
-
+    sudo apt-get update
+    sudo apt-get install nginx
 
 Git:
 
