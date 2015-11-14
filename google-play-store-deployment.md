@@ -1,0 +1,11 @@
+TODO List(deploy mobile app to google play);
+
+0.Apply Google Analysis feature;
+
+1.Generate Ionic Android APK.
+
+2.Submit with Google Play guidance.
+
+3. Disable deal feature
+
+4.Add user question submission
