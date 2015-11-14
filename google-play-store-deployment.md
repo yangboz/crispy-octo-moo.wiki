@@ -6,6 +6,6 @@ TODO List(deploy mobile app to google play);
 
 2.Submit with Google Play guidance.
 
-3. Disable deal feature
+3.Disable deal feature
 
 4.Add user question submission
