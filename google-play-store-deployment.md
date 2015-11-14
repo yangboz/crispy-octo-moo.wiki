@@ -9,3 +9,5 @@ TODO List(deploy mobile app to google play);
 3.Disable deal feature
 
 4.Add user question submission
+
+5.Add app description and screenshots 
