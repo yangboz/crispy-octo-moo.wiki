@@ -1,6 +1,6 @@
 TODO List(deploy mobile app to google play);
 
-0.Apply Google Analysis feature;
+0.Apply Google/Ionic Analysis feature;
 
 1.Generate Ionic Android APK.
 
