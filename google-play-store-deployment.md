@@ -2,6 +2,8 @@ TODO List(deploy mobile app to google play);
 
 0.Apply Google/Ionic Analysis feature;
 
+https://www.google.com/analytics/web/?et&authuser=0#management/Settings/a70169433w107349951p111828009/%3Fm.page%3DTrackingCode/
+
 1.Generate Ionic Android APK.
 
 2.Submit with Google Play guidance.
