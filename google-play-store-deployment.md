@@ -11,3 +11,7 @@ TODO List(deploy mobile app to google play);
 4.Add user question submission
 
 5.Add app description and screenshots 
+
+6.Implement basic Facebook posts filtering on selected tax benefit/credit categories
+
+7.User data backup from AWS
