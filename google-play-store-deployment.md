@@ -2,7 +2,19 @@ TODO List(deploy mobile app to google play);
 
 0.Apply Google/Ionic Analysis feature;
 
-https://www.google.com/analytics/web/?et&authuser=0#management/Settings/a70169433w107349951p111828009/%3Fm.page%3DTrackingCode/
+Google Analytics: https://www.google.com/analytics/web/?et&authuser=0#management/Settings/a70169433w107349951p111828009/%3Fm.page%3DTrackingCode/
+
+Ionic Analytics: http://docs.ionic.io/v1.0/docs/analytics-from-scratch
+    
+    ionic io init    
+
+    bower install --save-dev ionic-platform-web-client
+
+    ionic add ionic-service-core
+
+    ionic add ionic-service-analytics
+    
+    ionic serve
 
 1.Generate Ionic Android APK.
 
