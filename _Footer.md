@@ -1,1 +1,1 @@
-Spring-boot-social-restful-ionic!
+Spring-boot-social-mongo-restful-ionic!
