@@ -4,20 +4,17 @@ TODO List(deploy mobile app to google play);
 
 Google Analytics: https://www.google.com/analytics/web/?et&authuser=0#management/Settings/a70169433w107349951p111828009/%3Fm.page%3DTrackingCode/
 
-Ionic Analytics: http://docs.ionic.io/v1.0/docs/analytics-from-scratch
-    
-    ionic io init    
-
-    bower install --save-dev ionic-platform-web-client
-
-    ionic add ionic-service-core
-
-    ionic add ionic-service-analytics
-    
-    ionic serve
+Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-ionicframework/
 
 1.Generate Ionic Android APK.
-
+    
+    ionic platform add ios
+    ionic build ios
+    ionic emulate ios
+    ionic platform add android 
+    ionic build ios
+    ionic emulate ios
+   
 2.Submit with Google Play guidance.
 
 3.Disable deal feature
