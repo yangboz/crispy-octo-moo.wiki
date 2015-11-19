@@ -1,3 +1,3 @@
-# Linux
+# Linux (Ubuntu 14.04)
 
-# Mac
+# Mac (OSX El Capitan)
