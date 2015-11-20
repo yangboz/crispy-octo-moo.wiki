@@ -19,6 +19,17 @@ MongoDb:
 
 (https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
 
+Allow remote connection:
+
+Lastest MongoDb package on debian is bind to 127.0.0.1, this address doesn’t allow the connection by remote hosts, to change it u must set bind to 0.0.0.0 for eg:
+
+    ~: nano /etc/mongodb.conf
+    bind_ip = 0.0.0.0
+    port = 27017
+    ~:mongodb restart
+
+Done! Remember to secure the connection by password in production mode.
+
 Nginx:
 
     sudo apt-get update
