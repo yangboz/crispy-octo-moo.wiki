@@ -1,6 +1,6 @@
 AWS:
 
-ec2-54-218-60-55.us-west-2.compute.amazonaws.com
+http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com/
 
 JDK8: (http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 
