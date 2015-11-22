@@ -8,12 +8,17 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
 
 1.Generate Ionic Android APK.
     
+Testing:
+
     ionic platform add ios
     ionic build ios
     ionic emulate ios
     ionic platform add android 
     ionic build ios
     ionic emulate ios
+
+Building:
+
     cd IonicWebApp/platforms/android/
     brew install android-sdk
     gradle build
