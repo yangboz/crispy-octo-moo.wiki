@@ -15,6 +15,7 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
     ionic build ios
     ionic emulate ios
     cd IonicWebApp/platforms/android/
+    brew install android-sdk
     gradle build
    
 2.Submit with Google Play guidance.
