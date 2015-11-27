@@ -8,7 +8,7 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
 
 1.Generate Ionic Android APK.
     
-Testing:
+1.1.Testing:
 
     ionic platform add ios
     ionic build ios
@@ -17,18 +17,18 @@ Testing:
     ionic build ios
     ionic emulate ios
 
-Building:
-
-    cd IonicWebApp/platforms/android/
-    brew install android-sdk
-    gradle build
-
-With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
+1.2.With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
 
 Mulah: 
 
     cordova -d plugin add /Volumes/Transcend/github/phonegap-facebook-plugin --variable APP_ID="com.ionicframework.ionicwebapp807424" --variable APP_NAME="Mulah"
-   
+
+1.3.Building:
+
+    cd IonicWebApp/platforms/android/
+    brew install android-sdk
+    gradle build
+ 
 2.Submit with Google Play guidance.
 
 3.Disable deal feature
