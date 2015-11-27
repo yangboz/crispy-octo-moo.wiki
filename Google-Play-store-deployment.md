@@ -22,6 +22,12 @@ Building:
     cd IonicWebApp/platforms/android/
     brew install android-sdk
     gradle build
+
+With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
+
+Mulah: 
+
+    cordova -d plugin add /Volumes/Transcend/github/phonegap-facebook-plugin --variable APP_ID="com.ionicframework.ionicwebapp807424" --variable APP_NAME="Mulah"
    
 2.Submit with Google Play guidance.
 
