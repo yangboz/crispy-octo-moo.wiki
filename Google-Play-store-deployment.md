@@ -19,9 +19,10 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
 
 1.2.With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
 
+    $ git clone https://github.com/Wizcorp/phonegap-facebook-plugin.git
 Mulah: 
 
-    cordova -d plugin add /Volumes/Transcend/github/phonegap-facebook-plugin --variable APP_ID="com.ionicframework.ionicwebapp807424" --variable APP_NAME="Mulah"
+    cordova -d plugin add /github/phonegap-facebook-plugin --variable APP_ID="com.ionicframework.ionicwebapp807424" --variable APP_NAME="Mulah"
 
 1.3.Building:
 
