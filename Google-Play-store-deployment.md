@@ -28,8 +28,12 @@ Mulah:
 
     cd IonicWebApp/platforms/android/
     brew install android-sdk
-    gradle build
- 
+    gradle build -x lint
+
+Issues:
+
+http://stackoverflow.com/questions/31748218/google-analytics-with-ionic
+
 2.Submit with Google Play guidance.
 
 3.Disable deal feature
