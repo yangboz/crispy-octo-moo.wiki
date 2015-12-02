@@ -1,12 +1,12 @@
 TODO List(deploy mobile app to google play);
 
-0.Apply Google/Ionic Analysis feature;
+###0.Apply Google/Ionic Analysis feature;
 
 Google Analytics: https://www.google.com/analytics/web/?et&authuser=0#management/Settings/a70169433w107349951p111828009/%3Fm.page%3DTrackingCode/
 
 Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-ionicframework/
 
-1.Generate Ionic Android APK.
+###1.Generate Ionic Android APK.
 
 1.0.1.With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
 
