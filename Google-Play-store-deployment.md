@@ -8,10 +8,14 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
 
 1.Generate Ionic Android APK.
 
-1.0.Native Android facebook app tutorials: https://github.com/Wizcorp/phonegap-facebook-plugin/blob/master/platforms/android/README.md
+1.0.1.With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
+
+    $ git clone https://github.com/Wizcorp/phonegap-facebook-plugin.git
+
+1.0.2.Native Android facebook app tutorials: https://github.com/Wizcorp/phonegap-facebook-plugin/blob/master/platforms/android/README.md
 
     sudo cordova -d plugin add /Volumes/Transcend/github/phonegap-facebook-plugin --variable APP_ID="759417430835351" --variable APP_NAME="snap415"
-    
+
 1.1.Testing:
 
     ionic platform add ios
@@ -20,13 +24,6 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
     ionic platform add android 
     ionic build ios
     ionic emulate ios
-
-1.2.With cordova facebook login,see: https://ionicthemes.com/tutorials/about/native-facebook-login-with-ionic-framework
-
-    $ git clone https://github.com/Wizcorp/phonegap-facebook-plugin.git
-Mulah: 
-
-    cordova -d plugin add /github/phonegap-facebook-plugin --variable APP_ID="com.ionicframework.ionicwebapp807424" --variable APP_NAME="Mulah"
 
 1.3.Building:
 
