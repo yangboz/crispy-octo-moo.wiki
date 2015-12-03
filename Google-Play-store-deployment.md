@@ -16,6 +16,8 @@ Ionic Google Analytics: https://blog.nraboy.com/2014/06/using-google-analytics-i
 
     sudo cordova -d plugin add /Volumes/Transcend/github/phonegap-facebook-plugin --variable APP_ID="759417430835351" --variable APP_NAME="snap415"
 
+http://ngcordova.com/docs/plugins/facebook/
+
 1.1.Testing:
 
     ionic platform add ios
