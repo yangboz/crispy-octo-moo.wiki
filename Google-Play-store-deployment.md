@@ -24,8 +24,8 @@ http://ngcordova.com/docs/plugins/facebook/
     ionic build ios
     ionic emulate ios
     ionic platform add android 
-    ionic build ios
-    ionic emulate ios
+    ionic build android
+    ionic emulate android
 
 1.3.Building:
 
