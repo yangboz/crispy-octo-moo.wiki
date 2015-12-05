@@ -2,7 +2,9 @@ The services exposed should be corresponding to the front end tabs and tab items
 
 ##The top services should be:
 
-Glance at: http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8083/api/static/index.html
+Glance at: 
+
+http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8083/api/static/index.html
 
 ###1. /me 
 (corresponds to Snap415UserProfile entity with token)
