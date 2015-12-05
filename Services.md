@@ -2,14 +2,16 @@ The services exposed should be corresponding to the front end tabs and tab items
 
 ##The top services should be:
 
+Glance ag: http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8083/api/static/index.html
+
+###1. /me 
+(corresponds to Snap415UserProfile entity with token)
+
 Snap415Token object example:
 
 <code>
 {"id": "10206030920185106","provider": "facebook","token":"CAAKyr6YzgJcBAHObATYTsLUJuhNUbHzJcYHyH0dk2BziHQIn6Jv66sOXi8FChLLUHvQhGx0Dh8qRoB6bYdm2LiK3PdZCPlZB05u4qPv9hUNJ6EMfgYDv22ksgwLlAe2ZCoCKLDtnZBF0HZA0gAwfl30Ulahpye9VUIKecSiOMz3EVgg3QsAZCFIFL5coKlEF9PrEJRcEJeH5OLPbBUeGB5"}
 </code>
-
-###1. /me 
-(corresponds to Snap415UserProfile entity)
 
 ###2. /events 
 (corresponds to Snap415UserTaxEvents entity)
