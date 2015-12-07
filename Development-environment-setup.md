@@ -16,6 +16,8 @@ brew install ...
 
 https://developers.facebook.com/docs/facebook-login/ios
 
+https://developers.facebook.com/quickstarts/759417430835351/?platform=ios
+
     <!-- https://developers.facebook.com/docs/ios/getting-started -->
     <key>FacebookAppID</key>
     <string>759417430835351</string>
