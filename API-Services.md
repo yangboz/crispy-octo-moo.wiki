@@ -6,6 +6,26 @@ Glance at:
 
 http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8083/api/static/index.html
 
+Service items:
+
+//EITCCreditService
+//IncomeCategoryService
+//FilingCategoryService
+//ChildrenCategoryService
+//EVCreditService
+//MortgageInterestService
+//ChildrenKeywordsService
+//UserProfileService
+//UserMeService
+//FbUserProfileService
+//LiUserProfileService
+//OverviewService
+//DealService
+//CategoryDealService
+//TaxEventService
+//UserTaxEventService
+@see: https://github.com/yangboz/crispy-octo-moo/blob/master/IonicWebApp/www/js/services.js
+
 ###1. /me 
 (corresponds to Snap415UserProfile entity with token)
 
