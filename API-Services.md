@@ -24,7 +24,8 @@ Service items:
 //CategoryDealService
 //TaxEventService
 //UserTaxEventService
-@see: https://github.com/yangboz/crispy-octo-moo/blob/master/IonicWebApp/www/js/services.js
+
+@example: https://github.com/yangboz/crispy-octo-moo/blob/master/IonicWebApp/www/js/services.js
 
 ###1. /me 
 (corresponds to Snap415UserProfile entity with token)
