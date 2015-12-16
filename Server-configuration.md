@@ -39,7 +39,7 @@ Git:
 
     sudo apt-get install git
 
-Jenkins: 
+Jenkins:  http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8080
 
 (https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu)
 
