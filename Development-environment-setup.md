@@ -34,6 +34,10 @@ Latest MongoDb package on debian is bind to 127.0.0.1, this address doesn’t al
 
 Done! Remember to secure the connection by password in production mode.
 
+MongoDb UI Client
+
+http://robomongo.org
+
 Nginx:
 
     sudo apt-get update
