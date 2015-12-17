@@ -50,7 +50,17 @@ Git:
 
     sudo apt-get install git
 
+Nodejs and npm
 
+http://www.hostingadvice.com/how-to/install-nodejs-ubuntu-14-04/
+
+Cordova
+
+sudo npm install -g cordova
+
+Ionic
+
+$ sudo npm install -g ionic
 
 # Mac (OSX El Capitan)
 
