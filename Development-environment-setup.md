@@ -19,6 +19,8 @@ Maven3:
     sudo apt-get update
     sudo apt-get install maven3
 
+http://sysads.co.uk/2014/05/install-apache-maven-3-2-1-ubuntu-14-04/
+
 MongoDb: 
 
 (https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
