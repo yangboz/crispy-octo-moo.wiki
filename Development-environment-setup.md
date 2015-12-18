@@ -25,6 +25,7 @@ The above approach may not work. On a fresh Ubuntu 14.04, I(Peng) used the follo
 `wget http://ppa.launchpad.net/natecarlson/maven3/ubuntu/pool/main/m/maven3/maven3_3.2.1-0~ppa1_all.deb`
 `sudo gdebi maven3_3.2.1-0~ppa1_all.deb`
 `sudo ln -s /usr/share/maven3/bin/mvn /usr/bin/maven`
+
 http://sysads.co.uk/2014/05/install-apache-maven-3-2-1-ubuntu-14-04/
 
 MongoDb: 
