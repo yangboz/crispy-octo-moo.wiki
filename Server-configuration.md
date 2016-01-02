@@ -43,3 +43,6 @@ Jenkins:  http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8080
 
 (https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu)
 
+Known issue:(To be fixed!!!)
+
+Avoid been DDos Agent: http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Scenario1.html
