@@ -1,6 +1,6 @@
 AWS:
 
-http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com/
+http://54.201.26.68/
 
 JDK8: (http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 
@@ -41,10 +41,11 @@ Git:
 
 Jenkins: https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu 
 
-http://ec2-54-218-63-45.us-west-2.compute.amazonaws.com:8080
+http://54.201.26.68:8080
 
 (https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu)
 
 Known issue:(To be fixed!!!)
 
-Avoid been DDos Agent: http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Scenario1.html
+(TODO!)Avoid been DDos Agent: http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Scenario1.html
+(DONE!)Avoid been DDos Agent EC2 instance destroy with IP address(Using elastic IP);
