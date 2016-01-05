@@ -1,0 +1,11 @@
+This article discusses how to model data entities in the application. Currently, we have the following entities:
+
+UserProfile
+
+UserPosts
+
+UserTaxEvents
+
+UserDeals
+
+There is an issue on how to store the extracted data from UserPosts. More fundamentally, the issue is about how model people. There are two entities that define people, status and action (other dimensions are possible, but we focus on a feasible scheme to solve our problems). A status is an individual's being. An action is a behavior associated with an individual's certain status. Overtime, an individual can have different statuses at different period of time, or at the same period of time. For example, one can be a student, a worker, a retiree, a senior citizen through his/her life; one can also be a worker, a parent, a child, a student, etc. at the same time. Each status is defined on a certain time window. The action is associated with a status. For example, a person purchased a house, it is an action associated to that person's family member status. A person's job relocation is associated to that person's worker status. 
