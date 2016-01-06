@@ -27,5 +27,7 @@ A possible scheme:
 3. Define actions
 3.1) Status ID
 3.2) Action type
+3.3) Action time
+
 
 This means we need to disassemble the FB profile to map to the above structure.
