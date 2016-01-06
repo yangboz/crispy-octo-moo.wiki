@@ -17,9 +17,15 @@ In terms of implementation, the Facebook profile captures current and past statu
 A possible scheme:
 
 1. Define social clusters
+1.1）Family
+1.2) Work
 
 2. Define status
+2.1) Cluster ID
+2.2) Begin and end time
 
 3. Define actions
+3.1) Status ID
+3.2) Action type
 
 This means we need to disassemble the FB profile to map to the above structure.
