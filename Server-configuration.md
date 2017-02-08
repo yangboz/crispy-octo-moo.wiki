@@ -4,6 +4,7 @@ http://54.201.26.68/
 
 JDK8: (http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 
+    apt-get install software-properties-common
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
     sudo apt-get install oracle-java8-installer
